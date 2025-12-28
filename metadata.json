@@ -1,0 +1,5 @@
+{
+  "name": "DJ Song Tagger & Classifier",
+  "description": "A professional tool for DJs to automatically classify their music library using Gemini AI based on custom genre heuristics and directory mappings.",
+  "requestFramePermissions": []
+}
