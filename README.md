@@ -8,7 +8,7 @@
   
    **Automated metadata tagging for your entire music library.**
 
-   [Report Bug](https://github.com/user-attachments/assets/66716abe-cb59-4bb0-bf2e-4ac8f9a0decd) · [Request Feature](https://github.com/user-attachments/assets/66716abe-cb59-4bb0-bf2e-4ac8f9a0decd)
+   [Report Bug](https://github.com/ferburri/dj-song-tagger---classifier/issues) · [Request Feature](https://github.com/ferburri/dj-song-tagger---classifier/issues?q=state%3Aopen%20label%3Aenhancement)
 
 </div>
 
