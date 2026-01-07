@@ -1,20 +1,81 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+
+   ![Video Project 1](https://github.com/user-attachments/assets/a2992175-02ae-42a4-b202-41f7992e4635)
+
+   
+   # 🎵 DJAUTOMATION.IO
+  
+   **Automated metadata tagging for your entire music library.**
+
+   [Report Bug](https://github.com/user-attachments/assets/66716abe-cb59-4bb0-bf2e-4ac8f9a0decd) · [Request Feature](https://github.com/user-attachments/assets/66716abe-cb59-4bb0-bf2e-4ac8f9a0decd)
+
 </div>
 
-# Run and deploy your AI Studio app
+---
 
-This contains everything you need to run your app locally.
+## 📖 About The Project
 
-View your app in AI Studio: https://ai.studio/apps/temp/1
+Organizing a massive music library manually is tedious. **AI Music Classifier** solves this by leveraging the power of the **AI** to analyze, classify, and tag your audio files automatically.
 
-## Run Locally
+Whether you are a DJ, an archivist, or just a music lover, this tool ensures your library is perfectly sorted by genre, mood, and style.
 
-**Prerequisites:**  Node.js
+### ✨ Key Features
+* **Auto-Tagging:** Automatically fills in metadata for untagged tracks.
+* **Smart Classification:** Detects genre, sub-genre, and mood using AI analysis.
+* **Universal Compatibility:** Works with any standard music library structure.
+* **High Precision:** Powered by AI multimodal capabilities.
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🚀 Run Locally
+
+Follow these steps to set up the project on your local machine.
+
+### Prerequisites
+
+* **Node.js**: (Version 18+ recommended)
+* **Gemini API Key**: You need a valid API key from Google AI Studio.
+
+### Installation
+
+1.  **Clone the repository** (or download the files):
+    ```bash
+    git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+    cd your-repo-name
+    ```
+
+2.  **Install dependencies**:
+    ```bash
+    npm install
+    ```
+
+3.  **Configure Environment**:
+    Create a `.env.local` file in the root directory to store your credentials safely.
+    ```bash
+    cp .env.example .env.local
+    ```
+    Open the file and add your API key:
+    ```env
+    GEMINI_API_KEY=your_actual_api_key_here
+    ```
+
+4.  **Run the application**:
+    ```bash
+    npm run dev
+    ```
+
+The application will start, and you can begin processing your music library.
+
+---
+
+## 🛠️ Tech Stack
+
+* **Runtime:** Node.js
+* **AI Model:** Google Gemini API
+* **Language:** JavaScript / TypeScript
+
+---
+
+<div align="center">
+  <sub>Built with ❤️ for music lovers.</sub>
+</div>
