@@ -1,6 +1,7 @@
 <div align="center">
 
-   ![Video Project 1](https://github.com/user-attachments/assets/a2992175-02ae-42a4-b202-41f7992e4635)
+   ![Video Project 1](https://github.com/user-attachments/assets/0a989800-bffc-4227-add2-500c4b79c3f8)
+
 
    
    # 🎵 DJAUTOMATION.IO
