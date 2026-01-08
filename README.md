@@ -19,6 +19,7 @@ Organizing a massive music library manually is tedious. **AI Music Classifier** 
 Whether you are a DJ, an archivist, or just a music lover, this tool ensures your library is perfectly sorted by genre, mood, and style.
 
 ### ✨ Key Features
+
 * **Auto-Tagging:** Automatically fills in metadata for untagged tracks.
 * **Smart Classification:** Detects genre, sub-genre, and mood using AI analysis.
 * **Universal Compatibility:** Works with any standard music library structure.
@@ -37,28 +38,34 @@ Follow these steps to set up the project on your local machine.
 
 ### Installation
 
-1.  **Clone the repository** (or download the files):
+1. **Clone the repository** (or download the files):
+
     ```bash
     git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
     cd your-repo-name
     ```
 
-2.  **Install dependencies**:
+2. **Install dependencies**:
+
     ```bash
     npm install
     ```
 
-3.  **Configure Environment**:
+3. **Configure Environment**:
     Create a `.env.local` file in the root directory to store your credentials safely.
+
     ```bash
     cp .env.example .env.local
     ```
+
     Open the file and add your API key:
+
     ```env
     GEMINI_API_KEY=your_actual_api_key_here
     ```
 
-4.  **Run the application**:
+4. **Run the application**:
+
     ```bash
     npm run dev
     ```
@@ -76,5 +83,7 @@ The application will start, and you can begin processing your music library.
 ---
 
 <div align="center">
-  <sub>Built with ❤️ for music lovers.</sub>
+
+*Built with ❤️ for music lovers.*
+
 </div>
