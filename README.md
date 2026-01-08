@@ -2,9 +2,7 @@
 
    ![Video Project 1](https://github.com/user-attachments/assets/0a989800-bffc-4227-add2-500c4b79c3f8)
 
-
-   
-   # 🎵 DJAUTOMATION.IO
+# 🎵 DJ SONG TAGGER & CLASSIFIER
   
    **Automated metadata tagging for your entire music library.**
 

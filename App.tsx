@@ -171,8 +171,8 @@ if __name__ == "__main__":
   return (
     <div className="min-h-screen pb-20 selection:bg-indigo-500/30">
       <div className="bg-indigo-600 text-white text-[10px] font-bold py-1 px-4 flex justify-between uppercase tracking-[0.2em]">
-        <span>Automated DJ Library Processor v4.0</span>
-        <span>Mode: Script Generator & Online Sandbox</span>
+        <span>Automated DJ Library Processor v1.0</span>
+        <span>Online Sandbox</span>
       </div>
 
       <header className="border-b border-white/5 bg-black/40 backdrop-blur-xl sticky top-0 z-50">
@@ -184,7 +184,7 @@ if __name__ == "__main__":
               </svg>
             </div>
             <div>
-              <h1 className="text-xl font-black text-white tracking-tight uppercase">DJ_Automation.io</h1>
+              <h1 className="text-xl font-black text-white tracking-tight uppercase">DJ SONG TAGGER & CLASSIFIER</h1>
               <p className="text-[10px] text-slate-500 font-mono">GENERATE YOUR PERSONAL SCRIPT</p>
             </div>
           </div>
