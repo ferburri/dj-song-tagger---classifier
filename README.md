@@ -1,6 +1,7 @@
 <div align="center">
 
-   ![Video Project 1](https://github.com/user-attachments/assets/0a989800-bffc-4227-add2-500c4b79c3f8)
+   ![Demo](https://github.com/user-attachments/assets/fe03d862-224e-4fb6-be86-1416a8273469)
+
 
 # 🎵 DJ SONG TAGGER & CLASSIFIER
   
